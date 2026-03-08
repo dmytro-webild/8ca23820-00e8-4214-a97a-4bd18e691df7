@@ -131,13 +131,13 @@ export default function LandingPage() {
           metrics={[
             {
               id: "1",              value: "Her Gün",              title: "Taze Üretim",              description: "Sabahından başlayarak taze ürünler",              imageSrc:
-                "http://img.b2bpic.net/free-photo/border-from-leaves-buns_23-2147869496.jpg",              imageAlt: "Taze pastane ürünleri"},
+                "http://img.b2bpic.net/free-photo/border-from-leaves-buns_23-2147869496.jpg?_wi=1",              imageAlt: "Taze pastane ürünleri"},
             {
               id: "2",              value: "100%",              title: "Kaliteli Malzeme",              description: "Seçilmiş ve en iyi malzemeler",              imageSrc:
-                "http://img.b2bpic.net/free-photo/cake-with-candles-burning-evening_1304-4044.jpg",              imageAlt: "Premium pastane"},
+                "http://img.b2bpic.net/free-photo/cake-with-candles-burning-evening_1304-4044.jpg?_wi=1",              imageAlt: "Premium pastane"},
             {
               id: "3",              value: "25+",              title: "Yıl Deneyim",              description: "Mahallede güvenilir pastane",              imageSrc:
-                "http://img.b2bpic.net/free-photo/side-view-people-relaxing-indoors_23-2151030587.jpg",              imageAlt: "Pastane iç mekan"},
+                "http://img.b2bpic.net/free-photo/side-view-people-relaxing-indoors_23-2151030587.jpg?_wi=1",              imageAlt: "Pastane iç mekan"},
             {
               id: "4",              value: "Her Zaman",              title: "Güler Yüzlü Hizmet",              description: "Misafir memnuniyeti bizim önceliğimiz",              imageSrc:
                 "http://img.b2bpic.net/free-photo/home-celebration-friends-family-festive-table_169016-2312.jpg",              imageAlt: "Özel tasarım pasta"},
@@ -158,16 +158,16 @@ export default function LandingPage() {
             {
               id: "1",              category: "Tatlılar",              title: "Taze Fırın Ürünleri",              excerpt:
                 "Her gün sabahından itibaren taze üretilen poğaça, açma ve simit çeşitleri",              imageSrc:
-                "http://img.b2bpic.net/free-photo/border-from-leaves-buns_23-2147869496.jpg",              imageAlt: "Taze fırın ürünleri",              authorName: "Fatih Platin Pastanesi",              authorAvatar:
+                "http://img.b2bpic.net/free-photo/border-from-leaves-buns_23-2147869496.jpg?_wi=2",              imageAlt: "Taze fırın ürünleri",              authorName: "Fatih Platin Pastanesi",              authorAvatar:
                 "http://img.b2bpic.net/free-photo/border-from-leaves-buns_23-2147869496.jpg",              date: "Her Gün"},
             {
               id: "2",              category: "Özel Tasarım",              title: "Doğum Günü Pastaları",              excerpt:
                 "Özel gün pastaları, doğum günü tasarımları ve kişiye özel pastalar",              imageSrc:
-                "http://img.b2bpic.net/free-photo/cake-with-candles-burning-evening_1304-4044.jpg",              imageAlt: "Doğum günü pasta",              authorName: "Fatih Platin Pastanesi",              authorAvatar:
+                "http://img.b2bpic.net/free-photo/cake-with-candles-burning-evening_1304-4044.jpg?_wi=2",              imageAlt: "Doğum günü pasta",              authorName: "Fatih Platin Pastanesi",              authorAvatar:
                 "http://img.b2bpic.net/free-photo/cake-with-candles-burning-evening_1304-4044.jpg",              date: "Sipariş Üzerine"},
             {
               id: "3",              category: "Mekan",              title: "Pastane Vitrin ve İç Mekan",              excerpt: "Sıcak ve davetkar ortamımızda tatlı bir mola verin",              imageSrc:
-                "http://img.b2bpic.net/free-photo/side-view-people-relaxing-indoors_23-2151030587.jpg",              imageAlt: "Pastane iç mekan",              authorName: "Fatih Platin Pastanesi",              authorAvatar:
+                "http://img.b2bpic.net/free-photo/side-view-people-relaxing-indoors_23-2151030587.jpg?_wi=2",              imageAlt: "Pastane iç mekan",              authorName: "Fatih Platin Pastanesi",              authorAvatar:
                 "http://img.b2bpic.net/free-photo/side-view-people-relaxing-indoors_23-2151030587.jpg",              date: "Her Gün Açık"},
           ]}
           animationType="slide-up"
